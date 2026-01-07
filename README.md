@@ -1,5 +1,11 @@
 ## An Unassuminig Profile...
 
+You approach the wall. On it is inscribed a glowing text...
+
+# [XYZZY]()
+
+should you press it?
+
 <!--
 **fatfryer/fatfryer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
