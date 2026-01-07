@@ -4,7 +4,7 @@ You approach the wall. On it is inscribed a glowing text...
 
 ---
 
-# [XYZZY]()
+# [XYZZY](https://fatfryer.github.io/)
 
 should you press it?
 
